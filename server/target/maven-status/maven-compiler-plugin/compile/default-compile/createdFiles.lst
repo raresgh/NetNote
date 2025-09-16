@@ -1,0 +1,17 @@
+server/Config.class
+server/services/NoteService.class
+server/services/CollectionService.class
+server/api/SyncWebSocketHandler.class
+server/Main.class
+server/api/FileController.class
+server/SomeController.class
+server/database/CollectionRepository.class
+server/api/PersonListingController.class
+server/api/QuoteController.class
+server/services/FileService.class
+server/database/FileRepository.class
+server/api/CollectionController.class
+server/configuration/WebSocketConfig.class
+server/database/NoteRepository.class
+server/api/NoteController.class
+server/database/QuoteRepository.class

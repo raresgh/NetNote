@@ -1,0 +1,12 @@
+SideMenuCtrlTest.class
+ApplicationShellCtrlTest.class
+client/services/NoteServiceTest.class
+SideMenuCtrlTest$1.class
+client/services/TestCollectionManager.class
+client/services/TestConfigService.class
+client/services/CollectionManagerTest.class
+TestSideMenuCtrl.class
+client/services/TestNoteService.class
+TestCollectionManager.class
+ConfigServiceTest.class
+TestModule.class

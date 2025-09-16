@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.image.ImageView?>
+<BorderPane fx:id="rootPane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.scenes.ApplicationShellCtrl">
+    <!-- Top bar -->
+    <top>
+        <VBox>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <!-- MenuBar -->
+                <MenuBar fx:id="menuBar" prefHeight="22.0">
+                    <Menu fx:id="note" text="Note">
+                        <MenuItem fx:id="newNoteMenuItem" onAction="#createNote" text="New" />
+                        <MenuItem fx:id="exitNoteMenuItem" onAction="#exitApplication" text="Exit" />
+                    </Menu>
+                    <Menu fx:id="edit" text="Edit">
+                        <MenuItem fx:id="undo" text="Undo" />
+                        <MenuItem fx:id="redo" text="Redo" />
+                    </Menu>
+                    <Menu fx:id="help" text="Help">
+                        <MenuItem fx:id="about" onAction="#showAboutDialog" text="About" />
+                    </Menu>
+                </MenuBar>
+
+                <!-- Spacer between the left part and ComboBox -->
+                <Region HBox.hgrow="ALWAYS" />
+
+                <!-- ComboBox on the right -->
+                <ComboBox fx:id="comboBox" prefWidth="150.0"/>
+                <Button fx:id="editCollectionsButton" prefWidth="130">Edit Collections</Button>
+
+                <!-- ComboBox for language change -->
+                <ComboBox fx:id="changeLanguage" prefHeight="26.0" prefWidth="146.0" />
+
+            </HBox>
+
+            <HBox prefHeight="28.0" prefWidth="546.0" BorderPane.alignment="CENTER">
+                <TextField fx:id="searchBar" prefHeight="27.0" prefWidth="229.0" promptText="Search note" />
+                <Button fx:id="searchButton" mnemonicParsing="false" prefHeight="25.0" prefWidth="93.0" text="Search" />
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- Side menu -->
+    <left>
+    </left>
+
+    <!-- Center (Markdown editor placeholder) -->
+    <center>
+    </center>
+</BorderPane>

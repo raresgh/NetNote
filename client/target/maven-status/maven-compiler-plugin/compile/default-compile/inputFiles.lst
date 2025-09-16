@@ -1,0 +1,17 @@
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/Main.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/MyFXML.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/MyModule.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/models/ClientConfig.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/ApplicationShellCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/CreateNoteCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/EditCollectionsCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/FreshStartPopupCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/MarkdownEditorCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/SceneController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/scenes/SideMenuCtrl.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/services/CollectionManager.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/services/ConfigService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/services/FileService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/services/NoteService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/services/SyncService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/client/src/main/java/client/utils/ServerUtils.java

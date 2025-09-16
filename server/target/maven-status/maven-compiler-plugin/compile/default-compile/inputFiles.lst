@@ -1,0 +1,17 @@
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/Config.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/Main.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/SomeController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/CollectionController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/FileController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/NoteController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/PersonListingController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/QuoteController.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/api/SyncWebSocketHandler.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/configuration/WebSocketConfig.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/database/CollectionRepository.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/database/FileRepository.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/database/NoteRepository.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/database/QuoteRepository.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/services/CollectionService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/services/FileService.java
+/Users/raresmihoci/Documents/facultate/Q2/CSE1105_Project/projectfinal/csep-team-48/server/src/main/java/server/services/NoteService.java

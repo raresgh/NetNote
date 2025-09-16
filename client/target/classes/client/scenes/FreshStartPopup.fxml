@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+
+<GridPane
+        prefHeight="189.0"
+        prefWidth="543.0"
+        xmlns="http://javafx.com/javafx/17.0.12"
+        xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.scenes.FreshStartPopupCtrl">
+   <VBox alignment="CENTER" spacing="20" GridPane.hgrow="ALWAYS" prefWidth="500.0">
+      <Text fx:id="freshStartPopup" text="This is the first time you are running the client.&#10;Do you want to pre-configure a default collection on 'http://localhost:8080/'?" />
+      <HBox alignment="CENTER" spacing="10">
+         <Button fx:id="yesButton" text="YES" onAction="#handleYesButtonAction"/>
+         <Button fx:id="noButton" text="NO (quit app)" onAction="#handleNoButtonAction"/>
+      </HBox>
+   </VBox>
+</GridPane>

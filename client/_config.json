@@ -1,0 +1,16 @@
+{
+  "collectionDetailsList": [
+    {
+      "serverURL": "http://localhost:8080/",
+      "collectionId": 1
+    },
+    {
+      "serverURL": "http://localhost:8080/",
+      "collectionId": 2
+    }
+  ],
+  "defaultCollectionDetails": {
+    "serverURL": "http://localhost:8080/",
+    "collectionId": 1
+  }
+}
